@@ -1,4 +1,3 @@
-# Towns
 ```python
 for ... in towns():
 ```
