@@ -1,1 +1,1 @@
-Welcome to the EMC-info wiki!
+# Welcome to the EMC info documentation!
