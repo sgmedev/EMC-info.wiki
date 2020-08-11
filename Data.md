@@ -1,6 +1,7 @@
 Data is what the package uses to get info about things.\
 Every function/class that uses data allows you to specify data.\
-To specify data add `tdata, rdata` after the parameters.
+To specify data add `tdata, rdata` after the parameters.\
+Things that use data will get it themselves if it is not specified.
 
 ---
 ```python
