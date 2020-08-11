@@ -9,4 +9,5 @@ get_data()
 ```
 #### Returns
 - tdata, rdata\
+
 This is useful as getting data can take up to 15 seconds or more if internet is bad.
