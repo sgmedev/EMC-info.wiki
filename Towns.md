@@ -17,7 +17,7 @@ class Town(name)
 - **capital (bool)** – is the town the capital of its nation
 ----
 ```python
-for ... in onlineResidents():
+for ... in towns():
 ```
 #### Returns
 - **Town**
