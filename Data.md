@@ -6,4 +6,4 @@ To specify data add `tdata, rdata` after the parameters.
 get_data()
 ```
 #### Returns
-- tdata, rdata
+- **tdata, rdata**
